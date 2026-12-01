@@ -8,7 +8,7 @@ Please check [here for the latest design release on GitHub](https://github.com/I
 ## Overview
 **CAM-Fix** is a novel fully 3D printed external fixator device developed at Imperial College London. This project is intended for **research purposes only** and is currently **not for clinical use.** The CAM-Fix is under continuous development and refinement.
 
-![CAM-Fix Model Image]()
+![CAM-Fix Model Image](0.1%20Images/CAMFix_image.png)
 
 ## Status and Disclaimer
 - **Development Stage:** Prototype phase; subject to further design and testing.
@@ -19,12 +19,12 @@ Please check [here for the latest design release on GitHub](https://github.com/I
 - **CAD Design:** Developed in SolidWorks.
 - **Testing:** Subjected to preliminary Finite Element Analysis (FEA) and mechanical testing at Imperial College London.
 - **Adaptability:** Initially designed for lower limb applications but can be adapted for upper limb use via parametric modelling of rod and pin sizes.
-- **Sizes:** Currently only imperial 0.5" rod supported, with bone pin 5mm.
+- **Sizes:** Currently only imperial 0.5" rod supported, with bone pin 5mm and 6mm.
 
 
 ## 3D Printing Information
 - **Printer:** Prusa MK4
-- **Printer Settings:** 0.2mm Speed preset, 100% infill, no supports
+- **Printer Settings:** 0.2mm Speed preset, 100% infill, supports only on overhangs on cam (included in PrusaSlicer file).
 - **Material Selection:** Recommended material is **PLA**.  
 Choice of 3D printing material depends on local material availability and printer compatibility, however note this may affect performance/strength and has not been tested!
 Materials and printer models may change as testing progresses.
