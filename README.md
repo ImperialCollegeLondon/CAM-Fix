@@ -1,7 +1,7 @@
 # CAM-Fix: Completely Additively Manufactured Fixator for Bone Fractures
 ## Releases
 CAM-Fix is made available on the following 3D model databases:
-- [**CAM-Fix on Printables**](https://www.printables.com/model/)
+- [**CAM-Fix on Printables**](https://www.printables.com/model/1938008-cam-fix-completely-additively-manufactured-fixator)
 
 Please check [here for the latest design release on GitHub](https://github.com/ImperialCollegeLondon/CAM-Fix/releases), with version history and a list of changes.
 
